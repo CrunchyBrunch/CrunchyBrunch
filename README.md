@@ -2,10 +2,6 @@
 
 Architectural engineering student at Penn State, structural option. I build software that takes repetitive work out of engineering and leaves the decisions with the engineer.
 
-[![A small building with a push on its wall. Lines show the force running along the floors and down fifteen columns.](https://crunchybrunch.github.io/og/wind.png)](https://crunchybrunch.github.io/wind/)
-
-**[How a building carries wind](https://crunchybrunch.github.io/wind/)**. Press on a wall and follow the force to the ground. The solver runs in the page, and [the checks are published](https://crunchybrunch.github.io/check-my-math/).
-
 ### Engineering tools
 
 | | |
